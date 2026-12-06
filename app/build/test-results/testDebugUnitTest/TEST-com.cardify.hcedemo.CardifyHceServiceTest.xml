@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cardify.hcedemo.CardifyHceServiceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-06T02:19:40.628Z" hostname="DESKTOP-0G991U4" time="0.114">
+  <properties/>
+  <testcase name="unsupportedCommand_returnsErrorStatusWord" classname="com.cardify.hcedemo.CardifyHceServiceTest" time="0.033"/>
+  <testcase name="fullHandshake_modeB_vcard_returnsValidVCard30InChunks" classname="com.cardify.hcedemo.CardifyHceServiceTest" time="0.033"/>
+  <testcase name="fullHandshake_modeA_url_returnsValidNdefInChunks" classname="com.cardify.hcedemo.CardifyHceServiceTest" time="0.047"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

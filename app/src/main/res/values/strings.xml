@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Cardify HCE Demo</string>
+    <string name="hce_service_description">Cardify NFC Business Card HCE</string>
+    <string name="hce_aid_group_description">NFC Forum Type 4 NDEF Tag</string>
+</resources>

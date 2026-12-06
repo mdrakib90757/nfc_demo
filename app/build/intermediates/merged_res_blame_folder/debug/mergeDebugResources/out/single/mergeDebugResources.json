@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.cardify.hcedemo.app-debug-49:/xml_apduservice.xml.flat",
+        "source": "com.cardify.hcedemo.app-main-51:/xml/apduservice.xml"
+    }
+]
